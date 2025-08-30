@@ -7,6 +7,13 @@ pub struct VuiClient {
     req_puber: r2r::Publisher<r2r::unitree_api::msg::Request>,
 }
 
+// ros2 topic pub -r 10 \
+//   --qos-reliability reliable \
+//   --qos-durability volatile \
+//   --qos-depth 1 \
+//   /api/vui/request unitree_api/msg/Request \
+//   "{header: {identity: {id: $ID, api_id: 1005}, lease: {id: 0}, policy: {priority: 10, noreply: false}}, parameter: \"{\\\"brightness\\\": 10}\"}"
+
 impl VuiClient {
     pub fn from_node(node: &mut r2r::Node) -> Result<Self, r2r::Error> {
         let req_puber = node.create_publisher::<r2r::unitree_api::msg::Request>(

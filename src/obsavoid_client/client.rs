@@ -6,6 +6,13 @@ const OBSTACLES_AVOID_API_ID: i64 = 1001;
 pub struct ObsAvoidClient {
     req_puber: r2r::Publisher<r2r::unitree_api::msg::Request>,
 }
+// ros2 topic pub -r 10 \
+//  --qos-reliability reliable \
+// --qos-durability volatile --qos-depth 1 \
+// /api/obstacles_avoid/request unitree_api/msg/Request \
+//  "{header: {identity: {id: 1001, api_id: 1001}, \
+// lease: {id: 0}, policy: {priority: 10, noreply: false}}, \
+// parameter: \"{\\\"enable\\\": false}\"}"
 
 impl ObsAvoidClient {
     pub fn from_node(node: &mut r2r::Node) -> Result<Self, r2r::Error> {
