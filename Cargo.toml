@@ -1,0 +1,9 @@
+[package]
+name = "unitree_sdk2_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+r2r = { version= "0.9.5" }
+serde_json = { version = "1" }
+futures = { version = "0.3" }
