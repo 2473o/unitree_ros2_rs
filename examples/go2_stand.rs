@@ -221,7 +221,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         println!("\nReceived Ctrl+C, initiating graceful shutdown...");
         RUNNING.store(false, Ordering::SeqCst);
     })?;
-    
+
     println!("=== Go2 Stand Control Demo ===");
     println!("This demo demonstrates safe low-level motor control:");
     println!("• Phase 1 (0-3s): Robot will stand up smoothly");

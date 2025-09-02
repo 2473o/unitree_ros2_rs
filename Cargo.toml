@@ -43,3 +43,7 @@ path = "examples/obsavoid_demo.rs"
 [[example]]
 name = "sport_euler_demo"
 path = "examples/sport_euler_demo.rs"
+
+[[example]]
+name = "high_level_state"
+path = "examples/high_level_state.rs"

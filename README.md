@@ -21,3 +21,5 @@ source install/setup.bash
 - [ ] 实现运动控制
 - [ ] 实现避障开/关
 - [ ] 实现vui
+- [ ] lowlevel stand demo
+- [ ] sportmodestate demo
