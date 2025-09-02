@@ -21,20 +21,12 @@ chrono = { version = "0.4" }
 # tokio = {version = "1", features = ["full"]}
 
 [[example]]
-name = "library_demo"
-path = "examples/library_demo.rs"
-
-[[example]]
-name = "lidar_control_demo"
+name = "lidar_control"
 path = "examples/lidar_control_demo.rs"
 
 [[example]]
-name = "lidar_simple_test"
+name = "lidar_simple"
 path = "examples/lidar_simple_test.rs"
-
-[[example]]
-name = "lidar_continuous_demo"
-path = "examples/lidar_continuous_demo.rs"
 
 [[example]]
 name = "go2_stand"

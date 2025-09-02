@@ -15,20 +15,6 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::{Duration, Instant};
 use unitree_ros2_rs::utils::motor_crc::{get_crc, POS_STOP_F, VEL_STOP_F};
 
-// Joint indices (for reference, currently not used in this demo)
-// const FR_0: usize = 0;  // Front Right Hip
-// const FR_1: usize = 1;  // Front Right Thigh  
-// const FR_2: usize = 2;  // Front Right Calf
-// const FL_0: usize = 3;  // Front Left Hip
-// const FL_1: usize = 4;  // Front Left Thigh
-// const FL_2: usize = 5;  // Front Left Calf
-// const RR_0: usize = 6;  // Rear Right Hip
-// const RR_1: usize = 7;  // Rear Right Thigh
-// const RR_2: usize = 8;  // Rear Right Calf
-// const RL_0: usize = 9;  // Rear Left Hip
-// const RL_1: usize = 10; // Rear Left Thigh
-// const RL_2: usize = 11; // Rear Left Calf
-
 static RUNNING: AtomicBool = AtomicBool::new(true);
 
 pub struct LowLevelCmdSender {
