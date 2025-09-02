@@ -6,15 +6,20 @@
 pub mod sport_client;
 pub mod obsavoid_client;
 pub mod vui_client;
+pub mod lidar_client;
+pub mod utils;
 
 // Re-export commonly used types and functions
 pub use sport_client::{
-    motor_crc::get_crc,
     client::SportClient,
     state_machine::SportState,
 };
 pub use obsavoid_client::client::ObsAvoidClient;
 pub use vui_client::client::VuiClient;
+pub use lidar_client::{
+    client::{LidarClient, LidarCommand},
+};
+pub use utils::*;
 
 /// Initialize the Unitree SDK2 library
 /// 

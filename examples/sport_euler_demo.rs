@@ -24,6 +24,9 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let dt = 0.01; // 控制步长
     
     let mut req = Request::default();
+
+    sport_client.RecoveryStand(&mut req);
+    sport_client.BalanceStand(&mut req);
     
     while RUNNING.load(Ordering::SeqCst) {
         let elapsed = Utc::now().signed_duration_since(start_time);

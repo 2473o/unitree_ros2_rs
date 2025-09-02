@@ -22,16 +22,32 @@ chrono = { version = "0.4" }
 
 [[example]]
 name = "library_demo"
-path = "example/library_demo.rs"
+path = "examples/library_demo.rs"
+
+[[example]]
+name = "lidar_control_demo"
+path = "examples/lidar_control_demo.rs"
+
+[[example]]
+name = "lidar_simple_test"
+path = "examples/lidar_simple_test.rs"
+
+[[example]]
+name = "lidar_continuous_demo"
+path = "examples/lidar_continuous_demo.rs"
+
+[[example]]
+name = "go2_stand"
+path = "examples/go2_stand.rs"
 
 [[example]]
 name = "vui_blink"
-path = "example/vui_blink.rs"
+path = "examples/vui_blink.rs"
 
 [[example]]
 name = "obsavoid_demo"
-path = "example/obsavoid_demo.rs"
+path = "examples/obsavoid_demo.rs"
 
 [[example]]
 name = "sport_euler_demo"
-path = "example/sport_euler_demo.rs"
+path = "examples/sport_euler_demo.rs"

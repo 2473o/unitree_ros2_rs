@@ -5,7 +5,7 @@
 
 use unitree_ros2_rs::{
     init, version,
-    SportClient, ObsAvoidClient, VuiClient,
+    SportClient, ObsAvoidClient, VuiClient, LidarClient,
 };
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -19,12 +19,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     println!("- SportClient: for robot motion control");
     println!("- ObsAvoidClient: for obstacle avoidance");
     println!("- VuiClient: for voice user interface");
+    println!("- LidarClient: for lidar start/stop control");
     
     // Example of creating clients (commented out as they require ROS2 environment)
     /*
     let (sport_client, _node1) = SportClient::new("demo_sport", "")?;
     let (obs_client, _node2) = ObsAvoidClient::new("demo_obs", "")?;
     let (vui_client, _node3) = VuiClient::new("demo_vui", "")?;
+    let (lidar_client, _node4) = LidarClient::new("demo_lidar", "")?;
     
     println!("\nAll clients created successfully!");
     */

@@ -12,7 +12,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     for i in 0..3 {
         println!("Blink {}/3: ON", i + 1);
-        vui_client.set_brightness(&mut req, 10); // Set brightness to 10 (you can adjust this value)
+        vui_client.set_brightness(&mut req, 3); // Set brightness to 10 (you can adjust this value)
         sleep(Duration::from_millis(500));
 
         println!("Blink {}/3: OFF", i + 1);

@@ -2,7 +2,6 @@ use r2r::{self, QosProfile};
 use serde_json::{json, Value};
 use std::sync::mpsc::{self, Receiver};
 use std::time::{Duration, Instant};
-
 use super::sport_api_id::*;
 
 pub struct SportClient {
