@@ -29,7 +29,7 @@ uint8 gait_type //步态类型
                 0.idle  
                 1.trot  
                 2.run  
-                3.climb stair  
+                3.climb stair
                 4.forwardDownStair   
                 9.adjust
                 */

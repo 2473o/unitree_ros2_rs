@@ -1,2 +1,5 @@
 [env]
-IDL_PACKAGE_FILTER = "unitree_api;unitree_go;geometry_msgs;std_msgs;nav_msgs"
+IDL_PACKAGE_FILTER = "unitree_api;unitree_go;geometry_msgs;std_msgs;nav_msgs;tf2_msgs"
+
+[build]
+rustc-wrapper = "/home/alex/.cargo/bin/sccache"

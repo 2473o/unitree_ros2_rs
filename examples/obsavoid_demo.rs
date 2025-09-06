@@ -13,27 +13,17 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     // 开启避障
     println!("Enabling obstacle avoidance...");
     obsavoid_client.set_enable(&mut req, true);
-    sleep(Duration::from_secs(2));
+    sleep(Duration::from_secs(5));
 
     // 关闭避障
     println!("Disabling obstacle avoidance...");
     obsavoid_client.set_enable(&mut req, false);
-    sleep(Duration::from_secs(2));
+    sleep(Duration::from_secs(5));
 
     // 开启避障
     println!("Enabling obstacle avoidance again...");
     obsavoid_client.set_enable(&mut req, true);
-    sleep(Duration::from_secs(2));
-
-    // 关闭避障
-    println!("Finally disabling obstacle avoidance...");
-    obsavoid_client.set_enable(&mut req, false);
-
-
-    // 开启避障
-    println!("Enabling obstacle avoidance again...");
-    obsavoid_client.set_enable(&mut req, true);
-    sleep(Duration::from_secs(2));
+    sleep(Duration::from_secs(5));
 
     println!("Obstacle avoidance demo finished.");
 

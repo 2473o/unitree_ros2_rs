@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Rust library for Unitree robot ROS2"
 license = "MIT OR Apache-2.0"
-keywords = ["robotics", "unitree", "ros2" ]
+keywords = ["robotics", "unitree", "ros2", "go2"]
 categories = ["robotics", "api-bindings"]
 
 [lib]
@@ -47,3 +47,11 @@ path = "examples/sport_euler_demo.rs"
 [[example]]
 name = "high_level_state"
 path = "examples/high_level_state.rs"
+
+[[example]]
+name = "cmd_vel_demo"
+path = "examples/cmd_vel_demo.rs"
+
+[[example]]
+name = "odom_demo"
+path = "examples/odom_demo.rs"
